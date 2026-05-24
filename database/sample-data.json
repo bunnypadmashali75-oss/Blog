@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "name": "Ava Reed",
+      "email": "ava@example.com",
+      "password": "Password123"
+    }
+  ],
+  "posts": [
+    {
+      "title": "Designing a Minimal Blog Layout",
+      "content": "A clean blog design helps readers focus on your message. Use whitespace, readable typography, and subtle shadows to create a calm reading experience.",
+      "image": "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1200&q=80",
+      "category": "Design",
+      "author": "<user-id>",
+      "createdAt": "2026-05-01T08:30:00.000Z"
+    },
+    {
+      "title": "How to Write Engaging Articles",
+      "content": "Every strong article starts with a clear idea. Break concepts into manageable sections, include visuals, and add calls to action.",
+      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80",
+      "category": "Writing",
+      "author": "<user-id>",
+      "createdAt": "2026-05-08T11:45:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "content": "This is a helpful introduction to blogging trends!",
+      "author": "<user-id>",
+      "post": "<post-id>",
+      "createdAt": "2026-05-10T14:20:00.000Z"
+    }
+  ]
+}

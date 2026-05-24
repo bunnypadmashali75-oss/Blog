@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post Detail - BlogFlow</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="nav-placeholder"></div>
+  <main class="page-wrapper">
+    <div id="postDetail"></div>
+    <section class="card form-card">
+      <h2>Comments</h2>
+      <div id="commentsList"></div>
+      <form id="commentForm">
+        <div class="form-field">
+          <label for="commentContent">Add a comment</label>
+          <textarea id="commentContent" placeholder="Share your thoughts..." required></textarea>
+        </div>
+        <button class="btn-primary" type="submit">Post comment</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="loader-overlay"><div class="loader"></div></div>
+  <script src="js/app.js"></script>
+  <script src="js/posts.js"></script>
+  <script src="js/comments.js"></script>
+</body>
+</html>

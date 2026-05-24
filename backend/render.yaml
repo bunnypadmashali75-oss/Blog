@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: blog-platform-backend
+    env: node
+    plan: free
+    branch: main
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    envVars:
+      - key: PORT
+        value: "5000"
+      - key: MONGO_URI
+        fromDatabase: mongodb
+      - key: JWT_SECRET
+        value: "your_secret_key"

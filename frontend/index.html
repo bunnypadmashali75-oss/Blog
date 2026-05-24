@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlogFlow - Modern Blogging Platform</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="nav-placeholder"></div>
+  <main class="page-wrapper">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="category-chip">Explore stories</span>
+        <h1>Write, share, and grow your blog with elegant posts.</h1>
+        <p>Publish articles, connect with readers, and manage your posts with a lightweight blog platform built in HTML, CSS, JavaScript, Node.js, and MongoDB.</p>
+        <div class="hero-actions">
+          <a href="register.html" class="btn-primary">Start Writing</a>
+          <a href="login.html" class="btn-secondary">Sign In</a>
+        </div>
+      </div>
+      <div class="hero-panel card">
+        <div class="form-card">
+          <h2>Search fresh insights</h2>
+          <div class="form-field">
+            <label for="postSearch">Search posts</label>
+            <input id="postSearch" type="search" placeholder="Search by title or category" />
+          </div>
+          <div class="form-field">
+            <label for="categoryFilter">Filter by category</label>
+            <select id="categoryFilter"></select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div>
+        <div class="section-heading">
+          <h2>Latest posts</h2>
+          <p>Discover recent articles, curated for modern readers and writers.</p>
+        </div>
+        <div id="postsContainer" class="grid-card"></div>
+      </div>
+      <aside class="sidebar">
+        <div class="card form-card">
+          <h3>Recent reads</h3>
+          <div id="recentPosts"></div>
+        </div>
+        <div class="card form-card">
+          <h3>Quick tips</h3>
+          <p>Use the search bar to find categories and follow new story ideas.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>BlogFlow · Full stack blog platform</p>
+    <small>Deploy frontend on Vercel and backend on Render for the full experience.</small>
+  </footer>
+
+  <div class="loader-overlay"><div class="loader"></div></div>
+  <script src="js/app.js"></script>
+  <script src="js/posts.js"></script>
+</body>
+</html>
